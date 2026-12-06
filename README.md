@@ -6,7 +6,7 @@ FlightChecklistDB is a Python console program that stores flight checklists in a
 
 My purpose in writing this software was to learn how to create a database, and how to insert, update, delete, and query data from my own code. I also wanted to practice joins and aggregate functions, which are used in real reports.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/JtApJeGEa6I)
 
 # Relational Database
 
